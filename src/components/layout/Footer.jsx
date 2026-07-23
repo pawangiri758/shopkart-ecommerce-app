@@ -82,8 +82,7 @@ function Footer() {
             Shop<span className="text-accent-500">Kart</span>
           </p>
           <p className="text-xs text-gray-500">
-            A fictional demo store, styled after familiar marketplace UI patterns for
-            learning purposes only. Not affiliated with any real retailer.
+           Designed by Pawan Giri
           </p>
         </div>
       </div>
